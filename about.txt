@@ -1,3 +1,24 @@
 Why do we need nanoid?
 
 We need to generate a unique, random short code for every original URL.
+
+
+Why do we need it?
+We need to validate user input before saving it to MongoDB.
+
+For example:
+- URL should not be empty.
+- URL should have a valid format.
+- Required fields should be present.
+We'll use it for URL creation and authentication APIs.
+
+
+Why bcrypt?
+
+We should never store users' original passwords in MongoDB.
+
+Why JWT?
+
+JWT stands for JSON Web Token.
+
+After successful login, the backend generates a token that the user sends with protected API requests.
